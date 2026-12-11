@@ -254,3 +254,61 @@ body {
   transform: none;
   box-shadow: none;
 }
+.rank-list {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.rank-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 18px;
+  text-align: left;
+  background: rgba(251, 227, 234, 0.08);
+  border: 2px solid rgba(243, 182, 200, 0.25);
+  border-radius: 18px;
+}
+
+.rank-pos {
+  width: 36px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.rank-name {
+  flex: 1;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.rank-score {
+  font-weight: 600;
+  color: var(--pink);
+  white-space: nowrap;
+}
+
+.rank-1 {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.25), rgba(255, 215, 0, 0.06));
+  border-color: #ffd700;
+}
+
+.rank-2 {
+  background: linear-gradient(135deg, rgba(201, 209, 217, 0.25), rgba(201, 209, 217, 0.06));
+  border-color: #c9d1d9;
+}
+
+.rank-3 {
+  background: linear-gradient(135deg, rgba(205, 127, 50, 0.3), rgba(205, 127, 50, 0.06));
+  border-color: #cd7f32;
+}
+
+.rank-row.me {
+  box-shadow: 0 0 0 3px rgba(233, 138, 166, 0.5);
+}
